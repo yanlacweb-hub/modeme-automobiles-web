@@ -56,7 +56,7 @@ categories: ["Entretien & Mecanique"]
 
 <h2 class="wp-block-heading">Peut-on remplacer un seul pneu après une crevaison ?</h2>
 
-<p class="wp-block-paragraph">Oui, un seul pneu peut suffire après une crevaison. Ce choix dépend de deux vérifications successives.</p>
+<p class="wp-block-paragraph">Oui, un seul pneu peut suffire après une crevaison. Ce choix dépend de deux vérifications successives. C'est le même principe de précaution qui s'applique pour d'autres pièces de sécurité, comme lorsqu'il faut <a href="/guide-complet-quand-remplacer-les-plaquettes-de-frein/">remplacer les plaquettes de frein</a>.</p>
 
 <h3 class="wp-block-heading">Faire vérifier si le pneu est réparable</h3>
 
@@ -104,7 +104,7 @@ categories: ["Entretien & Mecanique"]
 
 <h2 class="wp-block-heading">Que relever avant de demander un devis ?</h2>
 
-<p class="wp-block-paragraph">Quelques informations suffisent pour obtenir un devis précis. Notez-les avant d'appeler l'atelier :</p>
+<p class="wp-block-paragraph">Quelques informations suffisent pour obtenir un devis précis. Notez-les avant d'appeler l'atelier (ce sont d'ailleurs les mêmes points à vérifier sur les pneus lors d'un <a href="/10-choses-a-verifier-lors-de-lachat-dune-voiture-doccasion/">achat de voiture d'occasion</a>) :</p>
 
 <ul class="wp-block-list">
 <li>le modèle exact du véhicule et son année ;</li>
@@ -116,4 +116,4 @@ categories: ["Entretien & Mecanique"]
 <li>les lignes du devis : prix unitaire, forfait montage, équilibrage et valves.</li>
 </ul>
 
-<p class="wp-block-paragraph">Comparez aussi l'indice de charge et l'indice de vitesse proposés. Ils ne doivent jamais être inférieurs à ceux de la dimension homologuée.</p>
+<p class="wp-block-paragraph">Comparez aussi l'indice de charge et l'indice de vitesse proposés. Ils ne doivent jamais être inférieurs à ceux de la dimension homologuée. Pour faire réaliser le montage dans de bonnes conditions, consultez notre comparatif <a href="/revision-complete-de-votre-voiture-pourquoi-opter-pour-un-centre-auto-plutot-quun-garage/">centre auto ou garage, que choisir</a>.</p>
