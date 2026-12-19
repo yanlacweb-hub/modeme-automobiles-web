@@ -847,7 +847,7 @@ details[open] .faq-q-arrow{transform:rotate(180deg)}
 <!-- ============================================================
      HERO
      ============================================================ -->
-<header class="hero" id="top">
+<div class="hero" id="top">
   <div class="hero-eyebrow">
     <span class="tag tag-blue">📋 Guide complet</span>
     <span class="tag tag-date">Mis à jour : janvier 2026</span>
@@ -886,7 +886,7 @@ details[open] .faq-q-arrow{transform:rotate(180deg)}
     <a href="#faq" class="btn-secondary">Voir les questions fréquentes</a>
   </div>
   <p class="hero-sub">Films PPF, vinyles de protection, accessoires d&rsquo;entretien — tout pour préserver la carrosserie et la mécanique de votre véhicule.</p>
-</header>
+</div>
 
 <!-- SOMMAIRE -->
 <nav class="toc-block" aria-label="Sommaire">
