@@ -68,7 +68,7 @@ categories: ["Entretien & Mecanique"]
 
 <p class="wp-block-paragraph">Si le pneu n'est pas réparable, la roue neuve doit être du même type que son voisin d'essieu. Cette règle découle de l'arrêté du 18 juillet 2019. Le même texte fixe une seconde limite à son article 5. <strong>L'écart entre les profondeurs des rainures principales d'un même essieu ne doit pas dépasser 5 mm.</strong></p>
 
-<p class="wp-block-paragraph">Au contrôle technique, un écart supérieur constitue une défaillance. Ce seuil ne valide pourtant ni la monte ni la compatibilité avec votre transmission. Un contrôle de l'essieu complet est donc nécessaire. Si celui-ci confirme qu'un remplacement est nécessaire, vous pouvez lire ces conseils d'entretien automobile avant votre rendez-vous de <a href="https://www.yoannpneus.fr/pneus/pneus-vl-vu.html" target="_blank" rel="noopener">montage pneu à Vesoul</a>.</p>
+<p class="wp-block-paragraph">Au contrôle technique, un écart supérieur constitue une défaillance. Ce seuil ne valide pourtant ni la monte ni la compatibilité avec votre transmission. Un contrôle de l'essieu complet est donc nécessaire. Si celui-ci confirme qu'un remplacement est nécessaire, vous pouvez lire ces conseils d'entretien automobile avant votre rendez-vous de <a href="https://www.yoannpneus.fr/" target="_blank" rel="noopener">montage pneu à Vesoul</a>.</p>
 
 <p class="wp-block-paragraph">Exemple : le pneu voisin mesure 5 mm, et celui neuf offre environ 8 mm. L'écart de 3 mm respecte la règle. Votre voiture risque pourtant de tirer légèrement d'un côté au freinage. Avec un voisin à 2,5 mm, l'écart dépasse 5 mm et la paire devient nécessaire. Vous vous demandez s'il faut changer les 2 pneus en cas de crevaison ? Tout dépend de cette mesure.</p>
 
