@@ -104,7 +104,7 @@ categories: ["Entretien & Mecanique"]
 
 <h2 class="wp-block-heading">Que relever avant de demander un devis ?</h2>
 
-<p class="wp-block-paragraph">Quelques informations suffisent pour obtenir un devis précis. Notez-les avant d'appeler l'atelier (ce sont d'ailleurs les mêmes points à vérifier sur les pneus lors d'un <a href="/10-choses-a-verifier-lors-de-lachat-dune-voiture-doccasion/">achat de voiture d'occasion</a>) :</p>
+<p class="wp-block-paragraph">Quelques informations suffisent pour obtenir un devis précis. Notez-les avant d'appeler l'atelier :</p>
 
 <ul class="wp-block-list">
 <li>le modèle exact du véhicule et son année ;</li>
