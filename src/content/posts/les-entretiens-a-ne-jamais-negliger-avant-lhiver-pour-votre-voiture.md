@@ -63,7 +63,7 @@ categories: ["Entretien & Mecanique"]
 
 
 
-<p class="wp-block-paragraph">Deux pneus hiver sur les roues motrices peuvent suffire légalement dans certains cas. En pratique, cette configuration crée un déséquilibre dangereux : pertes d&rsquo;adhérence soudaines en virage, instabilité au freinage d&rsquo;urgence. Sur une propulsion équipée seulement à l&rsquo;arrière, le comportement devient imprévisible — mélanger profils et technologies, c&rsquo;est rouler avec une chaussure de ski à droite et une tong à gauche.&nbsp;<strong>Équiper les quatre roues garantit stabilité, comportement prévisible et maîtrise optimale quelle que soit la surface.</strong></p>
+<p class="wp-block-paragraph">Deux pneus hiver sur les roues motrices peuvent suffire légalement dans certains cas. En pratique, cette configuration crée un déséquilibre dangereux : pertes d&rsquo;adhérence soudaines en virage, instabilité au freinage d&rsquo;urgence. Sur une propulsion équipée seulement à l&rsquo;arrière, le comportement devient imprévisible — mélanger profils et technologies, c&rsquo;est rouler avec une chaussure de ski à droite et une tong à gauche.&nbsp;<strong>Équiper les quatre roues garantit stabilité, comportement prévisible et maîtrise optimale quelle que soit la surface.</strong> Pour les critères précis qui imposent les quatre pneus ou autorisent une paire, consultez notre guide <a href="/changer-2-ou-4-pneus-voiture-comment-choisir/">changer 2 ou 4 pneus sur sa voiture, comment choisir</a>.</p>
 
 
 

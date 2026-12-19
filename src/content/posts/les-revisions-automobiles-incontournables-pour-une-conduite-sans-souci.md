@@ -1207,7 +1207,7 @@ details[open] .faq-q-arrow{transform:rotate(180deg)}
 
   <h3>Usure, équilibrage et parallélisme : quand intervenir ?</h3>
 
-  <p>La loi est claire sur ce point : la <strong>profondeur minimale légale des sculptures d&rsquo;un pneu est de 1,6 mm.</strong> En dessous de ce seuil, le pneu est hors d&rsquo;usage et votre véhicule n&rsquo;est plus en conformité. En pratique, les professionnels recommandent de remplacer les pneus dès 2 à 3 mm de profondeur restante — surtout si vous roulez souvent par temps de pluie, car la résistance à l&rsquo;aquaplaning chute rapidement sous ce niveau.</p>
+  <p>La loi est claire sur ce point : la <strong>profondeur minimale légale des sculptures d&rsquo;un pneu est de 1,6 mm.</strong> En dessous de ce seuil, le pneu est hors d&rsquo;usage et votre véhicule n&rsquo;est plus en conformité. En pratique, les professionnels recommandent de remplacer les pneus dès 2 à 3 mm de profondeur restante — surtout si vous roulez souvent par temps de pluie, car la résistance à l&rsquo;aquaplaning chute rapidement sous ce niveau. Et si un seul pneu est concerné, faut-il le remplacer seul ou avec son voisin d&rsquo;essieu ? Notre guide <a href="/changer-2-ou-4-pneus-voiture-comment-choisir/">changer 2 ou 4 pneus sur sa voiture, comment choisir</a> détaille les règles de compatibilité selon votre transmission.</p>
 
   <p>Pour vérifier l&rsquo;usure, regardez les témoins d&rsquo;usure moulés dans les rainures du pneu. Quand la sculpture arrive à leur niveau, le remplacement est impératif.</p>
 
